@@ -8,5 +8,6 @@
 import Foundation
 
 class Base64Coder {
+    //To Do
     
 }
